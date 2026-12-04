@@ -1,0 +1,7 @@
+Validação manual de FTP
+
+Alvo: 192.168.56.102 (Metasploitable 2)
+Cliente: ftp interativo no Kali Linux
+Usuário de laboratório: msfadmin
+Resultado observado: o servidor respondeu "230 Login successful".
+Validação adicional: pwd mostrou "/home/msfadmin"; ls listou o diretório "vulnerable".
