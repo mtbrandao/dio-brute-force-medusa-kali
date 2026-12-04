@@ -50,7 +50,7 @@ msfadmin
 admin
 ```
 
-O resultado do Nmap foi salvo na VM Kali como `/home/kali/desafio-dio/nmap.txt`; ainda falta copiá-lo para o repositório. Use somente listas pequenas e sintéticas, sem credenciais reais ou dados pessoais.
+O scan focado de SMB, incluindo as portas TCP `139` e `445`, está registrado junto à saída do enum4linux em `evidencias/enumeracao-smb.txt`. Use somente listas pequenas e sintéticas, sem credenciais reais ou dados pessoais.
 
 Estrutura dos arquivos de apoio:
 
@@ -58,9 +58,17 @@ Estrutura dos arquivos de apoio:
 wordlists/
   usuarios-lab.txt
   senhas-lab.txt
+evidencias/
+  enumeracao-smb.txt
+  ftp-login-manual.txt
+  hydra-dvwa.txt
+  medusa-ftp.txt
+  medusa-smb-spray.txt
 images/
-  ambiente-virtualbox.png
-  resultado-teste.png
+  dvwa-home-logado.png
+  ftp-login-manual.png
+  hydra-dvwa.png
+  medusa-smb-spray.png
 ```
 
 ## Cenários e resultados
